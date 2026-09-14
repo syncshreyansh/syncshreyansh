@@ -17,9 +17,9 @@ alt="Coding GIF"
 
 ### 👨🏻‍💻 About Me
 
-* 🎓 I'm currently a college student and passionate about learning new technologies.
+* 🎓 Currently a college student and passionate about learning new technologies.
 * 🌱 Always exploring, building, and improving my skills in tech.
-* 💻 Interested in **Web Development, Agentic AI, Software, Operating Systems, Hardware, and Technology**.
+* 💻 Interested in **Web Development, Software, Operating Systems, Hardware, and Technology**.
 * 🌐 Actively working on web development projects and experimenting with new ideas.
 * 🎬 Creative video editor working with **DaVinci Resolve**.
 * 🖥️ Strong interest and knowledge in **Windows, Android, hardware, and software**.
@@ -35,23 +35,34 @@ alt="Coding GIF"
 <p align="left">
 
 <a href="https://www.instagram.com/bitsandgears/" target="_blank">
-  <img src="https://i.ibb.co/HpLb925f/logo-modified.png" alt="Bits & Gears" height="35" width="35"/>
+  <img src="https://i.ibb.co/HpLb925f/logo-modified.png" alt="Bits & Gears" width="40" height="40"/>
 </a>
-&nbsp;&nbsp; <b>Bits & Gears</b>
-
-<br/><br/>
 
 <a href="https://www.linkedin.com/in/connectshreyansh/" target="_blank">
-  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Linkedin_icon.svg/1200px-Linkedin_icon.svg.png" alt="LinkedIn" height="35" width="35"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" alt="LinkedIn" width="40" height="40"/>
 </a>
-&nbsp;&nbsp; <b>LinkedIn</b>
-
-<br/><br/>
 
 <a href="https://www.instagram.com/shreyansh_.04/" target="_blank">
-  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Instagram_icon.png/2048px-Instagram_icon.png" alt="Instagram" height="35" width="35"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/instagram/instagram-original.svg" alt="Instagram" width="40" height="40"/>
 </a>
-&nbsp;&nbsp; <b>Personal Instagram</b>
+
+</p>
+
+<p align="left">
+
+<a href="https://www.instagram.com/bitsandgears/" target="_blank">
+  <b>Bits & Gears</b>
+</a>
+&nbsp;&nbsp; • &nbsp;&nbsp;
+
+<a href="https://www.linkedin.com/in/connectshreyansh/" target="_blank">
+  <b>LinkedIn</b>
+</a>
+&nbsp;&nbsp; • &nbsp;&nbsp;
+
+<a href="https://www.instagram.com/shreyansh_.04/" target="_blank">
+  <b>Personal Instagram</b>
+</a>
 
 </p>
 
@@ -63,6 +74,8 @@ alt="Coding GIF"
 
 <p align="left">
 
+<!-- Programming Languages -->
+
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="45" height="45"/>
 
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="C" width="45" height="45"/>
@@ -72,6 +85,10 @@ alt="Coding GIF"
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="CSS3" width="45" height="45"/>
 
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="45" height="45"/>
+
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="45" height="45"/>
+
+<!-- Web Development -->
 
 <img src="https://skillicons.dev/icons?i=express" alt="Express.js" width="45" height="45"/>
 
@@ -85,19 +102,37 @@ alt="Coding GIF"
 
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" alt="Next.js" width="45" height="45"/>
 
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="45" height="45"/>
+<!-- Development Tools -->
 
 <img src="https://skillicons.dev/icons?i=github" alt="GitHub" width="45" height="45"/>
+
+<img src="https://skillicons.dev/icons?i=figma" alt="Figma" width="45" height="45"/>
 
 <img src="https://i.ibb.co/b5f67rzg/dgkrji2-dcceb33c-b702-4613-9c87-84295aa358c4.png" alt="Windows" width="45" height="45"/>
 
 <img src="https://i.ibb.co/Zz4qskn6/and-modified.png" alt="Android" width="45" height="45"/>
 
+<!-- Creative Tools -->
+
 <img src="https://i.ibb.co/GQYkrb60/Da-Vinci-Resolve-Studio.png" alt="DaVinci Resolve" width="45" height="45"/>
 
 <img src="https://i.ibb.co/0y5hdfzq/105837515.png" alt="Canva" width="45" height="45"/>
 
+<!-- AI Tools -->
+
+<img src="https://cdn.simpleicons.org/anthropic" alt="Claude" width="45" height="45"/>
+
+<img src="https://cdn.simpleicons.org/openai" alt="ChatGPT" width="45" height="45"/>
+
+<img src="https://cdn.simpleicons.org/cursor" alt="Cursor" width="45" height="45"/>
+
+<!-- Antigravity -->
+
+<img src="https://i.ibb.co.com/" alt="Antigravity" width="45" height="45"/>
+
 </p>
+
+> ⚠️ **Note:** Replace the Antigravity image URL above with the official Antigravity logo URL/image you want to use. The current URL is just a placeholder because logo hosting/support for Antigravity may vary.
 
 ---
 
@@ -123,8 +158,8 @@ alt="Top Languages"
 
 ## 🚀 What I'm Currently Up To
 
-* ⚛️ Learning and building with **React.js**
-* 🌐 Creating exciting **Web Development Projects**
+* 🌐 Creating exciting **Web Development and AI-ML Projects**
+* 🤖 Exploring **AI-powered development tools**
 * 🧠 Exploring new technologies and software concepts
 * 🎬 Creating and editing content for **Bits & Gears**
 * 🚀 Working on projects that combine **technology and creativity**
