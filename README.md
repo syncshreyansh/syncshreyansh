@@ -8,12 +8,7 @@ A passionate tech enthusiast, web developer, and creative video editor from Indi
   I love building things with code, exploring technology, and telling stories through visuals.
 </p>
 
-<img
-src="https://media.giphy.com/media/K5kfQExKk731K/giphy.gif"
-width="300"
-align="right"
-alt="Coding GIF"
-/>
+<img src="assets/profile/gif.gif" alt="Coding GIF" width="300" align="right"/>
 
 ### 👨🏻‍💻 About Me
 
@@ -33,37 +28,17 @@ alt="Coding GIF"
 ## 🌐 Connect With Me
 
 <p align="left">
-
-<a href="https://www.instagram.com/bitsandgears/" target="_blank">
-  <img src="https://i.ibb.co/HpLb925f/logo-modified.png" alt="Bits & Gears" width="40" height="40"/>
-</a>
-
-<a href="https://www.linkedin.com/in/connectshreyansh/" target="_blank">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" alt="LinkedIn" width="40" height="40"/>
-</a>
-
-<a href="https://www.instagram.com/shreyansh_.04/" target="_blank">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/instagram/instagram-original.svg" alt="Instagram" width="40" height="40"/>
-</a>
-
+<a href="https://www.instagram.com/bitsandgears/"><img src="assets/profile/bits.png" alt="Bits &amp; Gears" width="40" height="40"/></a>
+<a href="https://www.linkedin.com/in/connectshreyansh/"><img src="assets/profile/linkedin.svg" alt="LinkedIn" width="40" height="40"/></a>
+<a href="https://www.instagram.com/shreyansh_.04/"><img src="assets/profile/instagram.svg" alt="Instagram" width="40" height="40"/></a>
 </p>
 
 <p align="left">
-
-<a href="https://www.instagram.com/bitsandgears/" target="_blank">
-  <b>Bits & Gears</b>
-</a>
+<a href="https://www.instagram.com/bitsandgears/"><b>Bits &amp; Gears</b></a>
 &nbsp;&nbsp; • &nbsp;&nbsp;
-
-<a href="https://www.linkedin.com/in/connectshreyansh/" target="_blank">
-  <b>LinkedIn</b>
-</a>
+<a href="https://www.linkedin.com/in/connectshreyansh/"><b>LinkedIn</b></a>
 &nbsp;&nbsp; • &nbsp;&nbsp;
-
-<a href="https://www.instagram.com/shreyansh_.04/" target="_blank">
-  <b>Personal Instagram</b>
-</a>
-
+<a href="https://www.instagram.com/shreyansh_.04/"><b>Personal Instagram</b></a>
 </p>
 
 📧 **Email:** [mailshreyanshhere@gmail.com](mailto:mailshreyanshhere@gmail.com)
@@ -73,85 +48,38 @@ alt="Coding GIF"
 ## 🛠️ Languages & Tools
 
 <p align="left">
-
-<!-- Programming Languages -->
-
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="45" height="45"/>
-
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="C" width="45" height="45"/>
-
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="HTML5" width="45" height="45"/>
-
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="CSS3" width="45" height="45"/>
-
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="45" height="45"/>
-
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="45" height="45"/>
-
-<!-- Web Development -->
-
-<img src="https://skillicons.dev/icons?i=express" alt="Express.js" width="45" height="45"/>
-
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="MongoDB" width="45" height="45"/>
-
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongoose/mongoose-original-wordmark.svg" alt="Mongoose" width="45" height="45"/>
-
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tailwindcss/tailwindcss-original.svg" alt="Tailwind CSS" width="45" height="45"/>
-
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="React.js" width="45" height="45"/>
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" alt="Next.js" width="45" height="45"/>
-
-<!-- Development Tools -->
-
-<img src="https://skillicons.dev/icons?i=github" alt="GitHub" width="45" height="45"/>
-
-<img src="https://skillicons.dev/icons?i=figma" alt="Figma" width="45" height="45"/>
-
-<img src="https://i.ibb.co/b5f67rzg/dgkrji2-dcceb33c-b702-4613-9c87-84295aa358c4.png" alt="Windows" width="45" height="45"/>
-
-<img src="https://i.ibb.co/Zz4qskn6/and-modified.png" alt="Android" width="45" height="45"/>
-
-<!-- Creative Tools -->
-
-<img src="https://i.ibb.co/GQYkrb60/Da-Vinci-Resolve-Studio.png" alt="DaVinci Resolve" width="45" height="45"/>
-
-<img src="https://i.ibb.co/0y5hdfzq/105837515.png" alt="Canva" width="45" height="45"/>
-
-<!-- AI Tools -->
-
-<img src="https://cdn.simpleicons.org/anthropic" alt="Claude" width="45" height="45"/>
-
-<img src="https://cdn.simpleicons.org/openai" alt="ChatGPT" width="45" height="45"/>
-
-<img src="https://cdn.simpleicons.org/cursor" alt="Cursor" width="45" height="45"/>
-
-<!-- Antigravity -->
-
-<img src="https://i.ibb.co.com/" alt="Antigravity" width="45" height="45"/>
-
+<img src="assets/profile/java.svg" alt="Java" width="45" height="45"/>
+<img src="assets/profile/c.svg" alt="C" width="45" height="45"/>
+<img src="assets/profile/html5.svg" alt="HTML5" width="45" height="45"/>
+<img src="assets/profile/css3.svg" alt="CSS3" width="45" height="45"/>
+<img src="assets/profile/javascript.svg" alt="JavaScript" width="45" height="45"/>
+<img src="assets/profile/python.svg" alt="Python" width="45" height="45"/>
+<img src="assets/profile/express.svg" alt="Express.js" width="45" height="45"/>
+<img src="assets/profile/mongodb.svg" alt="MongoDB" width="45" height="45"/>
+<img src="assets/profile/mongoose.svg" alt="Mongoose" width="45" height="45"/>
+<img src="assets/profile/tailwindcss.svg" alt="Tailwind CSS" width="45" height="45"/>
+<img src="assets/profile/react.svg" alt="React.js" width="45" height="45"/>
+<img src="assets/profile/nextjs.svg" alt="Next.js" width="45" height="45"/>
+<img src="assets/profile/github.svg" alt="GitHub" width="45" height="45"/>
+<img src="assets/profile/figma.svg" alt="Figma" width="45" height="45"/>
+<img src="assets/profile/windows.png" alt="Windows" width="45" height="45"/>
+<img src="assets/profile/android.png" alt="Android" width="45" height="45"/>
+<img src="assets/profile/resolve.png" alt="DaVinci Resolve" width="45" height="45"/>
+<img src="assets/profile/canva.png" alt="Canva" width="45" height="45"/>
+<img src="assets/profile/claude.svg" alt="Claude" width="45" height="45"/>
+<img src="assets/profile/chatgpt.svg" alt="ChatGPT" width="45" height="45"/>
+<img src="assets/profile/cursor.svg" alt="Cursor" width="45" height="45"/>
+<img src="assets/profile/anti.svg" alt="Antigravity" width="45" height="45"/>
 </p>
-
-> ⚠️ **Note:** Replace the Antigravity image URL above with the official Antigravity logo URL/image you want to use. The current URL is just a placeholder because logo hosting/support for Antigravity may vary.
 
 ---
 
 ## 📊 GitHub Stats
 
 <p align="center">
-
-<img
-src="https://github-readme-stats.vercel.app/api?username=syncshreyansh&show_icons=true&locale=en&hide_border=true"
-alt="Shreyansh's GitHub Stats"
-/>
-
+<img src="assets/profile/stats.svg" alt="Shreyansh&#x27;s GitHub Stats" />
 <br/>
-
-<img
-src="https://github-readme-stats.vercel.app/api/top-langs?username=syncshreyansh&show_icons=true&locale=en&layout=compact&hide_border=true"
-alt="Top Languages"
-/>
-
+<img src="assets/profile/top.svg" alt="Top Languages" />
 </p>
 
 ---

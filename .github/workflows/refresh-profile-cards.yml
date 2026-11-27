@@ -1,0 +1,49 @@
+name: Refresh profile cards
+on:
+  schedule:
+    - cron: '37 3 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-cards
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch and validate both cards
+        shell: python
+        run: |
+          from pathlib import Path
+          from urllib.request import urlopen
+          from xml.etree import ElementTree as ET
+
+          base = "https://github-readme-stats.vercel.app/api"
+          cards = [
+              ("stats", "?username=syncshreyansh&show_icons=true&locale=en&hide_border=true", "Total Stars Earned"),
+              ("top", "/top-langs?username=syncshreyansh&show_icons=true&locale=en&layout=compact&hide_border=true", "Most Used Languages"),
+          ]
+          updates = {}
+          for name, query, label in cards:
+              with urlopen(base + query, timeout=45) as response:
+                  data = response.read()
+              root = ET.fromstring(data)
+              if root.tag != "{http://www.w3.org/2000/svg}svg" or label not in " ".join(root.itertext()):
+                  raise ValueError(f"Missing expected content in {name} card")
+              updates[name] = data
+          for name, data in updates.items():
+              Path(f"assets/profile/{name}.svg").write_bytes(data)
+      - name: Save refreshed cards
+        run: |
+          git add -- assets/profile/stats.svg assets/profile/top.svg
+          if ! git diff --cached --quiet; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git commit -m 'Refresh profile stats cards'
+            git push
+          fi
